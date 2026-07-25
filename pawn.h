@@ -1,9 +1,13 @@
+#include <cstdint>
+#include <stdbool.h>
+#include <stdint.h>
+
 #ifndef PAWN
 #define PAWN
 
 typedef struct {
-    char letter;
-    char number;
+    uint8_t letter;
+    uint8_t number;
 } Position;
 
 typedef struct {
